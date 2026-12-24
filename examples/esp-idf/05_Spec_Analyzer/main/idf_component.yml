@@ -4,3 +4,6 @@ dependencies:
     version: "9.5.0"
     public: true
   espressif/esp-dsp: '*'
+  board_support:
+    path: ../../common/board_support
+  espressif/esp_lvgl_adapter: "0.8.0~1"

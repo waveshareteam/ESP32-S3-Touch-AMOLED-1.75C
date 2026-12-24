@@ -18,7 +18,7 @@ void setup() {
   Serial.begin(115200);
   Serial.printf("psram size : %d kb\r\n", ESP.getPsramSize() / 1024);
   Serial.printf("FLASH size : %d kb\r\n", ESP.getFlashChipSize() / 1024);
-  Wire.begin(15, 14);
+  Wire.begin(IIC_SDA, IIC_SCL);
 
   delay(200);
 

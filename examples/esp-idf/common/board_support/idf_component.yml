@@ -1,0 +1,7 @@
+dependencies:
+  waveshare/waveshare_boards:
+    version: "0.3.9"
+    public: true
+  espressif/esp_board_manager:
+    version: "0.7.6"
+    public: true

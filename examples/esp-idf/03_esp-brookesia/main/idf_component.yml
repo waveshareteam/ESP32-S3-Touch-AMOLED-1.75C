@@ -2,5 +2,6 @@
 dependencies:
   lvgl/lvgl:
     version: "9.5.0"
-  waveshare/esp32_s3_touch_amoled_1_75c:
-    version: "^3.0.0"
+  board_support:
+    path: ../../common/board_support
+  espressif/esp_lvgl_adapter: "0.8.0~1"

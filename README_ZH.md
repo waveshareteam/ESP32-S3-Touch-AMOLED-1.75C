@@ -34,7 +34,7 @@ ESP32-S3-Touch-AMOLED-1.75C 是一块手表形态的开发板，在 ESP32-S3 上
 | 电源管理 | AXP2101 |
 | 运动传感器 | QMI8658 六轴 IMU |
 | 音频 | ES7210 ADC 双数字麦克风；ES8311 音频编解码器 |
-| 板级支持 | 托管组件 `waveshare/esp32_s3_touch_amoled_1_75c` |
+| 板级支持 | ESP Board Manager，使用 `waveshare/waveshare_boards` 中的 `esp32_s3_touch_amoled_1_75c` |
 
 ## 📦 快速开始
 
@@ -52,6 +52,8 @@ ESP32-S3-Touch-AMOLED-1.75C 是一块手表形态的开发板，在 ESP32-S3 上
 
 ### ESP-IDF
 
+请保留 [common](examples/esp-idf/common/) 目录，按各示例说明选板后构建。示例 02 至 05 使用 LVGL 9。
+
 | 示例 | 主要功能 |
 | --- | --- |
 | [01_AXP2101](examples/esp-idf/01_AXP2101/README_ZH.md) | 电源管理和电池遥测 |
@@ -61,6 +63,8 @@ ESP32-S3-Touch-AMOLED-1.75C 是一块手表形态的开发板，在 ESP32-S3 上
 | [05_Spec_Analyzer](examples/esp-idf/05_Spec_Analyzer/README_ZH.md) | 麦克风频谱分析器 |
 
 ### Arduino
+
+Arduino 草图直接使用 [1.75C 引脚映射](examples/arduino/libraries/board_config/pin_config.h)，无需运行 `idf.py bmgr`。
 
 | 示例 | 主要功能 |
 | --- | --- |

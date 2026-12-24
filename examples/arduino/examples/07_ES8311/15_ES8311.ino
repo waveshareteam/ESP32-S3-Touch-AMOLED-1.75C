@@ -12,12 +12,6 @@ I2SClass i2s;
 
 #define I2C_NUM 0
 
-#define I2S_MCK_IO 16
-#define I2S_BCK_IO 9
-#define I2S_DI_IO 10
-#define I2S_WS_IO 45
-#define I2S_DO_IO 8
-
 const char *TAG = "esp32p4_i2s_es8311";
 
 esp_err_t es8311_codec_init(void) {
@@ -44,7 +38,7 @@ void setup() {
   Serial.begin(115200);
   Serial.setDebugOutput(true);
 
-  i2s.setPins(I2S_BCK_IO, I2S_WS_IO, I2S_DO_IO, I2S_DI_IO, I2S_MCK_IO);
+  i2s.setPins(PIN_ES7210_BCLK, PIN_ES7210_LRCK, PIN_ES8311_DOUT, PIN_ES7210_DIN, PIN_ES7210_MCLK);
   if (!i2s.begin(I2S_MODE_STD, EXAMPLE_SAMPLE_RATE, I2S_DATA_BIT_WIDTH_16BIT, I2S_SLOT_MODE_STEREO, I2S_STD_SLOT_BOTH)) {
     Serial.println("Failed to initialize I2S bus!");
     return;

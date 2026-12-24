@@ -35,7 +35,7 @@ firmware, and the schematic.
 | Power management | AXP2101 |
 | Motion sensor | QMI8658 six-axis IMU |
 | Audio | Dual digital microphones via ES7210 ADC; ES8311 audio codec |
-| Board support | Managed component: `waveshare/esp32_s3_touch_amoled_1_75c` |
+| Board support | ESP Board Manager, `esp32_s3_touch_amoled_1_75c` from `waveshare/waveshare_boards` |
 
 ## 📦 Quick Start
 
@@ -54,6 +54,8 @@ Factory firmware (restores the out-of-box demo): download the file whose name co
 
 ### ESP-IDF
 
+Keep the [common](examples/esp-idf/common/) directory and follow each example’s board selection steps before building. Examples 02–05 use LVGL 9.
+
 | Example | Main feature |
 | --- | --- |
 | [01_AXP2101](examples/esp-idf/01_AXP2101/) | Power management and battery telemetry |
@@ -63,6 +65,8 @@ Factory firmware (restores the out-of-box demo): download the file whose name co
 | [05_Spec_Analyzer](examples/esp-idf/05_Spec_Analyzer/) | Microphone spectrum analyzer |
 
 ### Arduino
+
+The native sketches use the [1.75C pin map](examples/arduino/libraries/board_config/pin_config.h) directly. No `idf.py bmgr` step is needed.
 
 | Example | Main feature |
 | --- | --- |

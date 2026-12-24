@@ -131,7 +131,7 @@ void setup() {
   Serial.println("Enter touch sleep mode.");
   touch.sleep();
   touch.reset();
-  touch.setMaxCoordinates(466, 466);
+  touch.setMaxCoordinates(LCD_WIDTH, LCD_HEIGHT);
   touch.setMirrorXY(true, true);
   attachInterrupt(
     TP_INT, []() {
