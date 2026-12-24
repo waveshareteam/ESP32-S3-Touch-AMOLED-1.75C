@@ -12,7 +12,11 @@ Runs the ESP-Brookesia phone-style UI with the bundled SquareLine demo app.
 
 ## How to Run
 
+Run these commands from this example directory in an activated ESP-IDF environment. Keep the adjacent [common](../common/) directory in place.
+
 ```bash
+python -m pip install --upgrade esp-bmgr-assist
+idf.py bmgr -b esp32_s3_touch_amoled_1_75c
 idf.py set-target esp32s3 build flash monitor
 ```
 
