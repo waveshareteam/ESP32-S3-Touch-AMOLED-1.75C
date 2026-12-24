@@ -1,5 +1,8 @@
 #pragma once
 
+// Native Arduino mapping of waveshare_boards 0.3.9, esp32_s3_touch_amoled_1_75c.
+// The sketches choose their own bus ports, clock rates and driver settings.
+
 #define XPOWERS_CHIP_AXP2101
 
 #define LCD_SDIO0 4
