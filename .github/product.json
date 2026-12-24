@@ -9,5 +9,10 @@
   "arduino": {
     "core": "3.3.11",
     "fqbn": "esp32:esp32:esp32s3:FlashSize=32M,PSRAM=opi,FlashMode=qio,PartitionScheme=app5M_fat24M_32MB,USBMode=hwcdc,CDCOnBoot=cdc"
+  },
+  "overrides": {
+    "ci_routing": {
+      "esp_idf_shared_patterns": ["examples/esp-idf/common/**"]
+    }
   }
 }
