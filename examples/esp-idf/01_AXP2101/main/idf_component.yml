@@ -1,0 +1,3 @@
+dependencies:
+  board_support:
+    path: ../../common/board_support
